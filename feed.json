@@ -7,6 +7,14 @@
 	"items": [
 		
 			{
+				"id": "http://haglund.micro.blog/2026/11/17/the-articles-in-this-writing.html",
+				
+				"content_html": "<p>The articles in <a href=\"http://writingslowly.micro.blog/2026/11/17/writing-is-thinking-ai-writing.html\">this Writing Slowly post</a> validates my recent behavior: my most used app at work is <a href=\"https://ia.net/writer\">iA Writer</a> not Figma or <a href=\"https://github.com/features/copilot\">GitHub Copilot</a>.</p>\n<p>What I create starts as writing or doodling. This is <em>thinking</em>. Letting a machine make a bad layout with a single sentence is not the path to good design.</p>\n",
+				"content_text": "The articles in [this Writing Slowly post](http://writingslowly.micro.blog/2026/11/17/writing-is-thinking-ai-writing.html) validates my recent behavior: my most used app at work is [iA Writer](https://ia.net/writer) not Figma or [GitHub Copilot](https://github.com/features/copilot).\n\nWhat I create starts as writing or doodling. This is _thinking_. Letting a machine make a bad layout with a single sentence is not the path to good design.\n",
+				"date_published": "2026-11-17T08:00:01-05:00",
+				"url": "https://haglund.app/2026/11/17/the-articles-in-this-writing.html"
+			},
+			{
 				"id": "http://haglund.micro.blog/2026/11/09/this-unsourced-map-of-chinas.html",
 				
 				"content_html": "<p>This <a href=\"https://bsky.app/profile/ky.fyi/post/3mziysu4jbc2h\">unsourced map</a> of China’s rail system is fascinating. For a month in 2008 I visited my (from Chicago) cousins in Shanghai. I wonder if I’d even recognize the spots I visited nearly 20 years later.</p>\n",

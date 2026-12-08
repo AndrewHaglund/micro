@@ -7,6 +7,14 @@
 	"items": [
 		
 			{
+				"id": "http://haglund.micro.blog/2026/12/06/we-are-watching-the-west.html",
+				
+				"content_html": "<p>We are watching <em><a href=\"https://www.themoviedb.org/tv/688\">The West Wing</a></em> (first time) and we just finished season 2. Hot damn, <em><a href=\"https://www.themoviedb.org/tv/688-the-west-wing/season/2/episode/22\">Two Cathedrals</a></em> is an all-timer.</p>\n",
+				"content_text": "We are watching _[The West Wing](https://www.themoviedb.org/tv/688)_ (first time) and we just finished season 2. Hot damn, _[Two Cathedrals](https://www.themoviedb.org/tv/688-the-west-wing/season/2/episode/22)_ is an all-timer.\n",
+				"date_published": "2026-12-06T21:52:15-06:00",
+				"url": "https://haglund.app/2026/12/06/we-are-watching-the-west.html"
+			},
+			{
 				"id": "http://haglund.micro.blog/2026/12/06/psa-i-was-paying-for.html",
 				
 				"content_html": "<p>PSA I was paying for Hulu ad-free and <em>adding</em> Disney Plus saved me $0.50/mo.</p>\n<p>“Get more for less this holiday season.™”</p>\n",
